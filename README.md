@@ -93,7 +93,7 @@ Where does the money go?
 
 A campaign-level view of net sales versus contribution profit, with an interactive waterfall that traces how gross sales become a contribution profit or loss.
 
-![Promotion Profitability Paradox](Sales%20Profitability%20Challenge_page-0001.jpg)
+![Promotion Profitability Paradox](dashboard-images/Sales%20Profitability%20Challenge_page-0001.jpg)
 
 **Page 2 — The Discount Dilemma**
 
@@ -103,7 +103,7 @@ Are extra sales worth the discount?
 
 A closer look at the relationship between discount levels, sales volume and profitability, including how the same discount bands perform across different campaigns.
 
-![The Discount Dilemma](Sales%20Profitability%20Challenge_page-0002.jpg)
+![The Discount Dilemma](dashboard-images/Sales%20Profitability%20Challenge_page-0002.jpg)
 
 **Page 3 — Beyond Revenue**
 
@@ -113,4 +113,4 @@ What's hiding behind the sales totals?
 
 An exploration of category margins, product–campaign profitability and the markets and sales channels where financial performance changes.
 
-![Beyond Revenue](Sales%20Profitability%20Challenge_page-0003.jpg)
+![Beyond Revenue](dashboard-images/Sales%20Profitability%20Challenge_page-0003.jpg)
